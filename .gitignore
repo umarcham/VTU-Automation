@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# PyInstaller / EXE
+build/
+dist/
+*.spec
+create_windows_exe.bat
+
+# Project Data
+entries.json
+entries.txt
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store
